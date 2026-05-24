@@ -1,0 +1,13 @@
+{
+  "itemGroup.harmonistitems": "Example Mod Tab",
+  "block.harmonistitems.example_block": "Example Block",
+  "item.harmonistitems.example_item": "Example Item",
+
+  "harmonistitems.configuration.title": "Harmonist Items Configs",
+  "harmonistitems.configuration.section.harmonistitems.common.toml": "Harmonist Items Configs",
+  "harmonistitems.configuration.section.harmonistitems.common.toml.title": "Harmonist Items Configs",
+  "harmonistitems.configuration.items": "Item List",
+  "harmonistitems.configuration.logDirtBlock": "Log Dirt Block",
+  "harmonistitems.configuration.magicNumberIntroduction": "Magic Number Text",
+  "harmonistitems.configuration.magicNumber": "Magic Number"
+}
