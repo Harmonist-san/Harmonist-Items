@@ -1,13 +1,27 @@
-{
-  "itemGroup.harmonistitems": "Example Mod Tab",
-  "block.harmonistitems.example_block": "Example Block",
-  "item.harmonistitems.example_item": "Example Item",
+﻿{
+  "itemGroup.harmonistitems.rings": "Harmonist Items",
 
-  "harmonistitems.configuration.title": "Harmonist Items Configs",
-  "harmonistitems.configuration.section.harmonistitems.common.toml": "Harmonist Items Configs",
-  "harmonistitems.configuration.section.harmonistitems.common.toml.title": "Harmonist Items Configs",
-  "harmonistitems.configuration.items": "Item List",
-  "harmonistitems.configuration.logDirtBlock": "Log Dirt Block",
-  "harmonistitems.configuration.magicNumberIntroduction": "Magic Number Text",
-  "harmonistitems.configuration.magicNumber": "Magic Number"
+  "item.harmonistitems.copper_ring_max_health_tier_1":    "Copper Ring",
+  "item.harmonistitems.copper_ring_attack_damage_tier_1": "Copper Ring",
+  "item.harmonistitems.copper_ring_attack_speed_tier_1":  "Copper Ring",
+  "item.harmonistitems.iron_ring_max_health_tier_1":      "Iron Ring",
+  "item.harmonistitems.iron_ring_attack_damage_tier_1":   "Iron Ring",
+  "item.harmonistitems.iron_ring_attack_speed_tier_1":    "Iron Ring",
+  "item.harmonistitems.golden_ring_max_health_tier_1":    "Golden Ring",
+  "item.harmonistitems.golden_ring_attack_damage_tier_1": "Golden Ring",
+  "item.harmonistitems.golden_ring_attack_speed_tier_1":  "Golden Ring",
+
+  "item.harmonistitems.copper_ring_max_health_attack_damage_tier_2":   "Copper Ring",
+  "item.harmonistitems.copper_ring_max_health_attack_speed_tier_2":    "Copper Ring",
+  "item.harmonistitems.copper_ring_attack_damage_attack_speed_tier_2": "Copper Ring",
+  "item.harmonistitems.iron_ring_max_health_attack_damage_tier_2":     "Iron Ring",
+  "item.harmonistitems.iron_ring_max_health_attack_speed_tier_2":      "Iron Ring",
+  "item.harmonistitems.iron_ring_attack_damage_attack_speed_tier_2":   "Iron Ring",
+  "item.harmonistitems.golden_ring_max_health_attack_damage_tier_2":   "Golden Ring",
+  "item.harmonistitems.golden_ring_max_health_attack_speed_tier_2":    "Golden Ring",
+  "item.harmonistitems.golden_ring_attack_damage_attack_speed_tier_2": "Golden Ring",
+
+  "item.harmonistitems.copper_ring_tier_3": "Copper Ring",
+  "item.harmonistitems.iron_ring_tier_3":   "Iron Ring",
+  "item.harmonistitems.golden_ring_tier_3": "Golden Ring"
 }
