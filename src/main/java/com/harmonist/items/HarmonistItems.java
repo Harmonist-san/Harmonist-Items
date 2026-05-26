@@ -1,5 +1,6 @@
 package com.harmonist.items;
 
+import com.harmonist.items.modifiers.Necklaces;
 import com.harmonist.items.modifiers.Rings;
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
@@ -15,5 +16,6 @@ public class HarmonistItems {
 
     public HarmonistItems(IEventBus modEventBus, ModContainer modContainer) {
         Rings.register(modEventBus);
+        Necklaces.register(modEventBus);
     }
 }

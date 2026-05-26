@@ -23,5 +23,29 @@
 
   "item.harmonistitems.copper_ring_tier_3": "Copper Ring",
   "item.harmonistitems.iron_ring_tier_3":   "Iron Ring",
-  "item.harmonistitems.golden_ring_tier_3": "Golden Ring"
+  "item.harmonistitems.golden_ring_tier_3": "Golden Ring",
+
+  "item.harmonistitems.copper_necklace_max_health_tier_1":    "Copper Necklace",
+  "item.harmonistitems.copper_necklace_attack_damage_tier_1": "Copper Necklace",
+  "item.harmonistitems.copper_necklace_attack_speed_tier_1":  "Copper Necklace",
+  "item.harmonistitems.iron_necklace_max_health_tier_1":      "Iron Necklace",
+  "item.harmonistitems.iron_necklace_attack_damage_tier_1":   "Iron Necklace",
+  "item.harmonistitems.iron_necklace_attack_speed_tier_1":    "Iron Necklace",
+  "item.harmonistitems.golden_necklace_max_health_tier_1":    "Golden Necklace",
+  "item.harmonistitems.golden_necklace_attack_damage_tier_1": "Golden Necklace",
+  "item.harmonistitems.golden_necklace_attack_speed_tier_1":  "Golden Necklace",
+
+  "item.harmonistitems.copper_necklace_max_health_attack_damage_tier_2":   "Copper Necklace",
+  "item.harmonistitems.copper_necklace_max_health_attack_speed_tier_2":    "Copper Necklace",
+  "item.harmonistitems.copper_necklace_attack_damage_attack_speed_tier_2": "Copper Necklace",
+  "item.harmonistitems.iron_necklace_max_health_attack_damage_tier_2":     "Iron Necklace",
+  "item.harmonistitems.iron_necklace_max_health_attack_speed_tier_2":      "Iron Necklace",
+  "item.harmonistitems.iron_necklace_attack_damage_attack_speed_tier_2":   "Iron Necklace",
+  "item.harmonistitems.golden_necklace_max_health_attack_damage_tier_2":   "Golden Necklace",
+  "item.harmonistitems.golden_necklace_max_health_attack_speed_tier_2":    "Golden Necklace",
+  "item.harmonistitems.golden_necklace_attack_damage_attack_speed_tier_2": "Golden Necklace",
+
+  "item.harmonistitems.copper_necklace_tier_3": "Copper Necklace",
+  "item.harmonistitems.iron_necklace_tier_3":   "Iron Necklace",
+  "item.harmonistitems.golden_necklace_tier_3": "Golden Necklace"
 }

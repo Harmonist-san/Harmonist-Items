@@ -66,10 +66,14 @@ public final class Rings {
                     .title(Component.translatable("itemGroup.harmonistitems.rings"))
                     .withTabsBefore(CreativeModeTabs.COMBAT)
                     .icon(() -> GOLDEN_RING_ICON.get().getDefaultInstance())
-                    .displayItems((params, output) ->
+                    .displayItems((params, output) -> {
                             ITEMS.getEntries().stream()
                                     .filter(h -> h != GOLDEN_RING_ICON)
-                                    .forEach(h -> output.accept(h.get())))
+                                    .forEach(h -> output.accept(h.get()));
+                            Necklaces.ITEMS.getEntries().stream()
+                                    .filter(h -> h != Necklaces.GOLDEN_NECKLACE_ICON)
+                                    .forEach(h -> output.accept(h.get()));
+                    })
                     .build());
 
     public static void register(IEventBus modEventBus) {
@@ -87,9 +91,9 @@ public final class Rings {
             Rarity rarity, String tier) {
         return ITEMS.registerItem(id, props -> {
             ItemAttributeModifiers mods = ItemAttributeModifiers.builder()
-                    .add(Attributes.MAX_HEALTH,    new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_0"), valHealth, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
-                    .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_1"), valDamage, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
-                    .add(Attributes.ATTACK_SPEED,  new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_2"), valSpeed,  AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
+                    .add(Attributes.MAX_HEALTH,    new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_ring_0"), valHealth, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
+                    .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_ring_1"), valDamage, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
+                    .add(Attributes.ATTACK_SPEED,  new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_ring_2"), valSpeed,  AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
                     .build();
             return new Item(props.stacksTo(1).rarity(rarity)
                     .component(DataComponents.ATTRIBUTE_MODIFIERS, mods)
@@ -103,8 +107,8 @@ public final class Rings {
             Rarity rarity, String tier) {
         return ITEMS.registerItem(id, props -> {
             ItemAttributeModifiers mods = ItemAttributeModifiers.builder()
-                    .add(attr1, new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_0"), val1, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
-                    .add(attr2, new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_1"), val2, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
+                    .add(attr1, new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_ring_0"), val1, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
+                    .add(attr2, new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_ring_1"), val2, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), EquipmentSlotGroup.ANY)
                     .build();
             return new Item(props.stacksTo(1).rarity(rarity)
                     .component(DataComponents.ATTRIBUTE_MODIFIERS, mods)
@@ -116,7 +120,7 @@ public final class Rings {
         return ITEMS.registerItem(id, props -> {
             ItemAttributeModifiers mods = ItemAttributeModifiers.builder()
                     .add(attribute,
-                         new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id), value, AttributeModifier.Operation.ADD_MULTIPLIED_BASE),
+                         new AttributeModifier(Identifier.fromNamespaceAndPath(HarmonistItems.MODID, id + "_ring_0"), value, AttributeModifier.Operation.ADD_MULTIPLIED_BASE),
                          EquipmentSlotGroup.ANY)
                     .build();
             return new Item(props.stacksTo(1).rarity(rarity)
