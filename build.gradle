@@ -31,6 +31,10 @@ def harmonistApiJar = fileTree('../harmonistapi-26.1.2/build/libs').matching {
     exclude '*-sources.jar'
 }.files.max { it.lastModified() }
 
+def trinketsJar = fileTree('run/mods').matching {
+    include 'trinkets-*.jar'
+}.files.max { it.lastModified() }
+
 base {
     archivesName = mod_id
 }
@@ -128,6 +132,9 @@ dependencies {
 
     compileOnly files(harmonistApiJar)
     localRuntime files(harmonistApiJar)
+
+    compileOnly files(trinketsJar)
+    localRuntime files(trinketsJar)
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

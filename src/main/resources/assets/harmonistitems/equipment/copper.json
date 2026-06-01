@@ -1,0 +1,13 @@
+{
+  "layers": {
+    "humanoid": [
+      {"texture": "harmonistitems:copper_top"}
+    ],
+    "humanoid_leggings": [
+      {"texture": "harmonistitems:copper_bottom"}
+    ],
+    "humanoid_baby": [
+      {"texture": "harmonistitems:copper_baby"}
+    ]
+  }
+}

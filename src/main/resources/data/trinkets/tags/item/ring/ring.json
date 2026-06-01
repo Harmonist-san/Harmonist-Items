@@ -1,0 +1,15 @@
+{
+  "values": [
+    "harmonistitems:copper_ring_common",
+    "harmonistitems:copper_ring_uncommon",
+    "harmonistitems:copper_ring_rare",
+    "harmonistitems:iron_ring_common",
+    "harmonistitems:iron_ring_uncommon",
+    "harmonistitems:iron_ring_rare",
+    "harmonistitems:golden_ring_common",
+    "harmonistitems:golden_ring_uncommon",
+    "harmonistitems:golden_ring_rare",
+    "harmonistitems:featherfall_ring",
+    "harmonistitems:hellfire_ring"
+  ]
+}
